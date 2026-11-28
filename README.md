@@ -7,9 +7,10 @@
 | **Asignatura** | Laboratorio de Programación |
 | **Curso** | 6° G |
 | **Año** | 2026 |
-| **Alumno/a** | [COMPLETAR: nombre y apellido] |
+| **Alumno/a** | [COMPLETAR: tobias olmos] |
 
-🎮 **Jugar online (GitHub Pages):** [COMPLETAR: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/]
+🎮 **Jugar online (GitHub Pages):** [COMPLETAR:[https:
+[(https://tobiequiolmos.github.io/tp-17-recuperatorio-de-informatica67/)](https://tobiequiolmos.github.io/tp-17-recuperatorio-de-informatica67/)
 🎥 **Video de demostración:** [COMPLETAR: enlace de YouTube / Drive]
 
 ## Créditos y proyecto base
