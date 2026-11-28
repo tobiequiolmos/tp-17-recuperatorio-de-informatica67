@@ -11,7 +11,7 @@
 
 🎮 **Jugar online (GitHub Pages):** [COMPLETAR:[https:
 [(https://tobiequiolmos.github.io/tp-17-recuperatorio-de-informatica67/)](https://tobiequiolmos.github.io/tp-17-recuperatorio-de-informatica67/)
-🎥 **Video de demostración:** [COMPLETAR: enlace de YouTube / Drive]
+🎥 **Video de demostración:** [COMPLETAR:[ enlace de YouTube / Drive](https://youtu.be/cBYyI9CBzHI)]
 
 ## Créditos y proyecto base
 Este trabajo es una adaptación del juego **Icy Tower** del repositorio
