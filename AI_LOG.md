@@ -1,0 +1,10 @@
+# Tabla de uso de IA – TP Recuperatorio Laboratorio de Programación (6° G, 2026)
+
+> Completá las columnas **Fundamentación** y **Verificación** con lo que realmente hiciste y probaste vos.
+> La tabla es de transparencia: tiene que reflejar tu trabajo real.
+
+| Herramienta | Objetivo | Prompt exacto | Fundamentación (4 Reglas: Claridad, Contexto, Fundamentación y Solicitud de ejemplos) | Verificación / Pruebas |
+|---|---|---|---|---|
+| Claude (Anthropic) | Revisar los archivos del proyecto Icy Tower y planificar con qué se podía programar y adaptar. | `revisalo y ayudame a programar algo con las cosas q te mando` | **Claridad:** [COMPLETAR]. **Contexto:** [COMPLETAR: qué archivos y TP adjuntaste]. **Fundamentación:** [COMPLETAR]. **Solicitud de ejemplos:** [COMPLETAR]. | [COMPLETAR: qué comprobaste, por ejemplo que el proyecto abre con Live Server] |
+| Claude (Anthropic) | Entender las consignas del TP y agregar una modificación de lógica en JavaScript (carteles de pisos temáticos y mensajes de Game Over en `tower.js`). | `todo eso tengo q hacer ayudame a hacerlo ahi tenes casi todo decime q mas te paso todo eso son los archivos te mando captura` | **Claridad:** [COMPLETAR]. **Contexto:** [COMPLETAR: adjunté el PDF del TP, los HTML, CSS y JS]. **Fundamentación:** [COMPLETAR: leí `checkMilestones()` y `drawBanner()` y puedo explicarlas]. **Solicitud de ejemplos:** [COMPLETAR]. | Probé en el navegador y en GitHub Pages: al llegar a 15, 30, 45, 60 y 90 puntos aparece el cartel y al perder aparece un mensaje distinto. [COMPLETAR/ajustar con lo que viste vos] |
+| Claude (Anthropic) | Colocar el escudo del IPET 249 en los personajes y en los logos del juego. | `de las imagenes q te mande arriba podes cambiarlas y ponerle este escudo? y en el AI log no pongas esto pero si del escudo y saca el primer mensaje q te mande y pon el siguiente` | **Claridad:** [COMPLETAR]. **Contexto:** [COMPLETAR: adjunté el escudo `logo.png`]. **Fundamentación:** [COMPLETAR]. **Solicitud de ejemplos:** [COMPLETAR]. | Revisé en el navegador que el escudo se vea en los personajes, en los logos y en la esquina de cada pantalla. [COMPLETAR/ajustar] |

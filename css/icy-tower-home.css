@@ -1,0 +1,42 @@
+body {
+  background-image: url('../image/background-for-game.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: 'Pacifico', cursive;
+}
+
+.logo {
+  margin-top: -7%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  height: 40%;
+}
+
+.options {
+  margin-left: 6%;
+}
+
+.options a {
+  font: outline;
+  font-size: 500%;
+  font: bold;
+  color: #f5c518;
+  margin-left: 10%;
+  margin-top: -0.3%;
+  font-family: 'Pacifico', cursive;
+  text-decoration: none;
+}
+
+.options a:hover {
+  color: #d9a400;
+}
+
+.home {
+  width: 4%;
+  float: right;
+  opacity: 0.5;
+}
+
+.options a { text-shadow: 3px 3px #4a0d1d; }
